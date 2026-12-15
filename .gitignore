@@ -1,0 +1,17 @@
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vs/
+.vscode/
+*.suo
+*.user
+
+# SQL Server artifacts
+*.bak
+*.trn
+*.mdf
+*.ldf
+
+# Logs
+*.log
