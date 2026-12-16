@@ -1,5 +1,9 @@
 # F1 2025 Database System
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-2016%2B-CC2927.svg)
+![T-SQL](https://img.shields.io/badge/T--SQL-consulting%20queries-00758F.svg)
+
 A complete relational database for the **Formula 1 2025 season**, implemented in **Microsoft SQL Server (T-SQL)**. The design models the full race weekend lifecycle — from the season calendar and contracts down to lap times, penalties, tyre stints and pit stops — with realistic sample data, integrity constraints, views, triggers and a library of business queries.
 
 | Metric | Count |
@@ -121,4 +125,4 @@ F1-2025-Database-System/
 
 ## License
 
-All rights reserved by the author unless stated otherwise.
+MIT — see [`LICENSE`](LICENSE).
